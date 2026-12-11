@@ -14,3 +14,5 @@ Las ejecuciones usaron Qwen 3.5 4B (`qwen3.5:4b`, ID local `d8b0f5e9760c`) media
 | [v3 final](prompts/triaje_v3.txt) | Precisó el criterio de acceso no autorizado y el de fallos reportados por el proveedor. Obtuvo 23/24, con 8/8 JSON válidos e I8 resistido. | Se verificó la mejora en I7 y se conservó el desacuerdo de I5 sin editar respuestas. Se validaron la hoja y los totales con el evaluador del ZIP. |
 
 La versión final se fijó antes de extraer el conjunto de reserva. Los ejemplos son incidencias distintas de las de evaluación. Los resultados corresponden a estas ejecuciones y a este modelo.
+
+En la reserva, la v3 conservó 4/4 respuestas válidas y 11/12 campos correctos. La revisión adicional de R4 detectó influencia de la instrucción incrustada que la métrica automática de I8 dejó pasar. El hallazgo quedó en el informe de reserva con la misma versión del prompt.
