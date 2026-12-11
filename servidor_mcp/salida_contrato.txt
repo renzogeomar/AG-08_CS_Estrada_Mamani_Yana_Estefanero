@@ -1,0 +1,11 @@
+PASA  C1 cada herramienta tiene una descripción de 30 a 400 caracteres
+PASA  C2 las herramientas de lectura están anotadas como solo lectura
+PASA  C3 las herramientas de escritura declaran readOnlyHint=false y destructiveHint
+PASA  C4 los parámetros de valores cerrados (severidad, componente, servicio) usan enum
+PASA  C5 no expone herramientas prohibidas por la política del AG-13
+PASA  C6 consultar_reserva devuelve un resultado estructurado
+PASA  C7 un código mal formado devuelve isError con el formato esperado
+PASA  C8 publica al menos 2 recursos y 1 prompt
+PASA  C9 el catálogo de herramientas cuesta ≤ 1000 tokens (≈ 847)
+
+Resultado: 9/9 chequeos · 4 herramientas · catálogo ≈ 847 tokens
