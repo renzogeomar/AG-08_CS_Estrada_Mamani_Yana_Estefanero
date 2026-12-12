@@ -1,10 +1,11 @@
-"""HU-RC-21: calcular el reembolso por cancelación (tarea 2: porcentaje por anticipación)."""
+"""HU-RC-21: calcular el reembolso por cancelación (tarea 3: monto y redondeo)."""
 import math
-from decimal import Decimal, InvalidOperation
+from decimal import ROUND_HALF_UP, Decimal, InvalidOperation
 
 from rutacolca.politica import MOTIVOS
 
 MONTO_MAXIMO = Decimal("10000")
+CENTAVO = Decimal("0.01")
 MOTIVOS_SIN_COSTO = ("clima", "operador")
 # Tramos de la cancelación del cliente: (horas mínimas, porcentaje), de mayor a menor.
 TRAMOS_CLIENTE = ((72, 100), (24, 50))
@@ -35,5 +36,7 @@ def _porcentaje(horas, motivo):
 
 
 def calcular_reembolso(monto_pagado, horas_antes, motivo):
-    _, horas = _validar_entradas(monto_pagado, horas_antes, motivo)
-    return {"porcentaje": _porcentaje(horas, motivo)}
+    monto, horas = _validar_entradas(monto_pagado, horas_antes, motivo)
+    porcentaje = _porcentaje(horas, motivo)
+    reembolso = (monto * porcentaje / 100).quantize(CENTAVO, rounding=ROUND_HALF_UP)
+    return {"monto": reembolso, "porcentaje": porcentaje}
