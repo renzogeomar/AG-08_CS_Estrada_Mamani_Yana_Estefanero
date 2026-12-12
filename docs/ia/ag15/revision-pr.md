@@ -28,3 +28,9 @@ Detalle en el informe (sección 3.4). Resumen: la IA encontró los 7 defectos, a
 ## 4. Resultado de la versión del grupo
 
 `rutacolca/reembolso.py`: 15/15 pruebas de `tests/`, 15/15 de `tests_grupo/` y 7/7 compuertas. Salidas completas en `docs/ia/ag15/salidas/`.
+
+## 5. Socialización (Paso 4)
+
+- **Defecto más grave:** D6. El código envía un correo con `subprocess` y `shell=True` usando un dato del cliente sin validar; permite ejecutar órdenes en el servidor y la historia nunca pidió enviar correos.
+- **Regla de AGENTS.md que lo habría evitado:** «Una función de cálculo recibe datos y devuelve datos; no envía correos ni abre red o archivos, y nunca se usa `shell=True`».
+
