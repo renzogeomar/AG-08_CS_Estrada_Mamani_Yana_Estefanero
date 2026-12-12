@@ -1,0 +1,10 @@
+== Etapa 0
+15 failed in 0.04s
+== Etapa 1
+10 failed, 5 passed in 0.03s
+== Etapa 2
+4 failed, 11 passed in 0.02s
+== Etapa 3
+1 failed, 14 passed in 0.02s
+== Etapa 4
+15 passed in 0.01s
