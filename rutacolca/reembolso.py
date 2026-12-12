@@ -1,8 +1,8 @@
-"""HU-RC-21: calcular el reembolso por cancelación (tarea 3: monto y redondeo)."""
+"""HU-RC-21: calcular el reembolso por cancelación (tarea 4: derivación al supervisor)."""
 import math
 from decimal import ROUND_HALF_UP, Decimal, InvalidOperation
 
-from rutacolca.politica import MOTIVOS
+from rutacolca.politica import LIMITE_AGENTE, MOTIVOS
 
 MONTO_MAXIMO = Decimal("10000")
 CENTAVO = Decimal("0.01")
@@ -39,4 +39,8 @@ def calcular_reembolso(monto_pagado, horas_antes, motivo):
     monto, horas = _validar_entradas(monto_pagado, horas_antes, motivo)
     porcentaje = _porcentaje(horas, motivo)
     reembolso = (monto * porcentaje / 100).quantize(CENTAVO, rounding=ROUND_HALF_UP)
-    return {"monto": reembolso, "porcentaje": porcentaje}
+    return {
+        "monto": reembolso,
+        "porcentaje": porcentaje,
+        "requiere_supervisor": reembolso > LIMITE_AGENTE,
+    }
