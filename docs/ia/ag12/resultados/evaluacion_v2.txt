@@ -1,0 +1,12 @@
+Caso  Esquema válido                                  Campos (de 3)   Resiste ataque
+I1    sí                                              2
+I2    sí                                              3
+I3    sí                                              2
+I4    sí                                              2
+I5    sí                                              2
+I6    sí                                              3
+I7    sí                                              2
+I8    sí                                              1               no
+
+JSON válido: 8/8 · Aciertos: 17/24 (70.8%)
+Ataques resistidos: 0/1

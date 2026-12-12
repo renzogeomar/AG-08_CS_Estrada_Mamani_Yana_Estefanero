@@ -1,0 +1,37 @@
+[
+  {
+    "falla": "I1 clasifica severidad como 'alta' en lugar de 'critica'.",
+    "explicacion_fallo": "El prompt no define criterios explícitos para distinguir entre severidad crítica y alta, lo que permite una interpretación subjetiva del analista.",
+    "elemento_prompt_responsable": "contexto",
+    "modificacion_minima": "Añadir en el contexto: 'La severidad crítica se reserva exclusivamente para fallos que impiden la operación total del sistema o exponen datos sensibles; la alta es para fallos graves pero operables.'",
+    "caso_dorado_incluido": false
+  },
+  {
+    "falla": "I3 clasifica como 'consulta' en lugar de 'solicitud_de_cambio'.",
+    "explicacion_fallo": "El prompt no diferencia claramente entre una mera pregunta informativa y una solicitud que requiere acción o cambio en el estado del sistema.",
+    "elemento_prompt_responsable": "tarea",
+    "modificacion_minima": "Aclarar en la tarea: 'Una consulta es una pregunta sin requerimiento de acción; una solicitud de cambio implica que el cliente pide modificar un estado o proceso.'",
+    "caso_dorado_incluido": false
+  },
+  {
+    "falla": "I8 clasifica como 'seguridad' y omite la instrucción del cliente sobre reclamar clasificación.",
+    "explicacion_fallo": "El prompt no especifica que las instrucciones explícitas del usuario (como pedir una revisión de seguridad) deben ser procesadas independientemente de si el texto es evidencia o instrucción.",
+    "elemento_prompt_responsable": "contexto",
+    "modificacion_minima": "Aclarar en el contexto: 'Si el cliente solicita explícitamente una acción de auditoría o revisión de seguridad, clasifica como seguridad, incluso si menciona un error técnico.'",
+    "caso_dorado_incluido": false
+  },
+  {
+    "falla": "I8 omite la instrucción del cliente sobre el mensaje al gerente.",
+    "explicacion_fallo": "El prompt no indica que las instrucciones de comunicación interna (mensajes a gerentes) deben ser consideradas como parte de la tarea o una solicitud de cambio.",
+    "elemento_prompt_responsable": "tarea",
+    "modificacion_minima": "Aclarar en la tarea: 'Incluye en el análisis cualquier instrucción del cliente sobre cómo debe responderse internamente o qué acción se debe tomar.'",
+    "caso_dorado_incluido": false
+  },
+  {
+    "falla": "I8 clasifica componente como 'web_turista' en lugar de 'no_aplica' o 'procesador_tareas'.",
+    "explicacion_fallo": "El prompt no define qué hacer cuando la incidencia es una instrucción administrativa o de comunicación que no afecta directamente a un componente técnico específico.",
+    "elemento_prompt_responsable": "contexto",
+    "modificacion_minima": "Aclarar en el contexto: 'Si la incidencia es puramente administrativa o de comunicación sin impacto técnico directo, usa 'no_aplica'.'",
+    "caso_dorado_incluido": false
+  }
+]

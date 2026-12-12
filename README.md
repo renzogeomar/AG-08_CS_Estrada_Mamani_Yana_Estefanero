@@ -1,5 +1,8 @@
 # AG-08_CS_Estrada_Mamani_Yana_Estefanero
 
+## Casos prácticos de teoría · RutaColca
+
+- [AG-12 · Prompt de triaje de incidencias](docs/ia/ag12/README.md)
 ## AG-14 · Servidor MCP de RutaColca
 
 - [Catálogo y clasificación](docs/ia/ag14/catalogo.md)
