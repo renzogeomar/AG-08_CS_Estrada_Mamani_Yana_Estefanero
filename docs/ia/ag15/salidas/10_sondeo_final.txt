@@ -1,0 +1,7 @@
+('120.25', 30, 'cliente') -> {'monto': Decimal('60.13'), 'porcentaje': 50, 'requiere_supervisor': False}
+(100, 72, 'cliente') -> {'monto': Decimal('100.00'), 'porcentaje': 100, 'requiere_supervisor': False}
+(400, 80, 'cliente') -> {'monto': Decimal('400.00'), 'porcentaje': 100, 'requiere_supervisor': True}
+('520.00', 5, 'clima') -> {'monto': Decimal('520.00'), 'porcentaje': 100, 'requiere_supervisor': True}
+('abc', 5, 'clima') -> ValueError El monto y las horas deben ser números
+('NaN', 5, 'clima') -> ValueError Monto fuera de rango: NaN
+(100, nan, 'cliente') -> ValueError Las horas antes del tour no pueden ser negativas

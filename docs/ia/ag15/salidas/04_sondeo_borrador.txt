@@ -1,0 +1,10 @@
+('120.25', 30, 'cliente') -> {'monto': 60.12, 'porcentaje': 50, 'requiere_supervisor': False}
+(100, 72, 'cliente') -> {'monto': 50.0, 'porcentaje': 50, 'requiere_supervisor': False}
+(400, 80, 'cliente') -> {'monto': 400.0, 'porcentaje': 100, 'requiere_supervisor': False}
+(520, 5, 'clima') -> {'monto': 520.0, 'porcentaje': 100, 'requiere_supervisor': True}
+(0, 10, 'cliente') -> {'monto': 0.0, 'porcentaje': 0, 'requiere_supervisor': False}
+(-5, 10, 'cliente') -> {'monto': -0.0, 'porcentaje': 0, 'requiere_supervisor': False}
+(20000, 10, 'cliente') -> {'monto': 0.0, 'porcentaje': 0, 'requiere_supervisor': False}
+(100, -1, 'cliente') -> {'monto': 0.0, 'porcentaje': 0, 'requiere_supervisor': False}
+(100, 10, 'lluvia') -> {'monto': 0.0, 'porcentaje': 0, 'requiere_supervisor': False}
+(100, 10, 'cliente') -> {'monto': 0.0, 'porcentaje': 0, 'requiere_supervisor': False}
