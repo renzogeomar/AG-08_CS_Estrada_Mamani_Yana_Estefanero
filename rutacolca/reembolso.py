@@ -1,10 +1,13 @@
-"""HU-RC-21: calcular el reembolso por cancelación (tarea 1: validar entradas)."""
+"""HU-RC-21: calcular el reembolso por cancelación (tarea 2: porcentaje por anticipación)."""
 import math
 from decimal import Decimal, InvalidOperation
 
 from rutacolca.politica import MOTIVOS
 
 MONTO_MAXIMO = Decimal("10000")
+MOTIVOS_SIN_COSTO = ("clima", "operador")
+# Tramos de la cancelación del cliente: (horas mínimas, porcentaje), de mayor a menor.
+TRAMOS_CLIENTE = ((72, 100), (24, 50))
 
 
 def _validar_entradas(monto_pagado, horas_antes, motivo):
@@ -22,6 +25,15 @@ def _validar_entradas(monto_pagado, horas_antes, motivo):
     return monto, horas
 
 
+def _porcentaje(horas, motivo):
+    if motivo in MOTIVOS_SIN_COSTO:
+        return 100
+    for minimo, porcentaje in TRAMOS_CLIENTE:
+        if horas >= minimo:
+            return porcentaje
+    return 0
+
+
 def calcular_reembolso(monto_pagado, horas_antes, motivo):
-    _validar_entradas(monto_pagado, horas_antes, motivo)
-    raise NotImplementedError
+    _, horas = _validar_entradas(monto_pagado, horas_antes, motivo)
+    return {"porcentaje": _porcentaje(horas, motivo)}
