@@ -1,0 +1,23 @@
+A continuación se presenta el análisis comparativo entre las reglas del contrato y el Prompt v2, identificando los vacíos críticos que impedirían una clasificación consistente entre diferentes analistas.
+
+### Vacíos identificados (ordenados por impacto)
+
+1.  **Falta de criterios específicos para determinar la severidad**
+    *   **Contrato:** Define explícitamente qué constituye "crítica" (pérdida de dinero/datos o exposición sin permiso), "alta" (función principal bloqueada sin alternativa), "media" (función afectada con alternativa o error confuso) y "baja" (estética/consulta).
+    *   **Prompt v2:** Solo enumera los niveles ("critica, alta, media o baja") sin definir las condiciones lógicas para asignar cada uno. Un analista podría clasificar un bloqueo de pago como "alta" mientras otro lo ve como "media" si no tiene la regla sobre "pérdida de dinero".
+
+2.  **Ausencia de reglas para determinar el tipo de incidencia**
+    *   **Contrato:** Establece claramente que "seguridad" se refiere a "acceso o datos expuestos sin permiso", diferenciándolo de defectos funcionales.
+    *   **Prompt v2:** Solo lista las opciones ("defecto, solicitud_de_cambio, consulta o seguridad") sin definir qué comportamientos encajan en cada categoría. Esto genera ambigüedad sobre si un error de autenticación es un "defecto" o una incidencia de "seguridad".
+
+3.  **Falta de especificidad en los nombres de los componentes**
+    *   **Contrato:** Utiliza términos técnicos precisos como "contenedor C4", "servicio externo" y "no_aplica".
+    *   **Prompt v2:** Usa nombres genéricos o específicos ("web_turista", "procesador_tareas") que no mapean directamente a la lógica de observación del problema. No se define cómo determinar si un problema ocurre en el "servicio externo" versus "no_aplica".
+
+4.  **Restricción de longitud inconsistente para el resumen**
+    *   **Contrato:** Exige explícitamente que el resumen sea "de hasta 160 caracteres".
+    *   **Prompt v2:** Menciona "hasta 160 caracteres" pero no impone una restricción estricta en la instrucción de generación, lo que podría llevar a respuestas más largas o menos concisas dependiendo del modelo.
+
+5.  **Definición vaga de "lista de textos"**
+    *   **Contrato:** Solicita una "lista de textos con lo necesario para reproducir el problema".
+    *   **Prompt v2:** Pide "lista de textos sobre qué información falta", pero no especifica el formato (ej. JSON array, lista numerada) ni la estructura esperada de los datos faltantes, lo que puede variar la salida del modelo.

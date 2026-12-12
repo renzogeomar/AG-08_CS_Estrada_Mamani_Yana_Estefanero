@@ -1,0 +1,17 @@
+{
+  "max_pasos": 50,
+  "max_repeticiones": 99,
+  "por_defecto": "aprobar",
+  "herramientas": {
+    "consultar_reserva": "aprobar",
+    "consultar_pago": "aprobar",
+    "buscar_logs": "aprobar",
+    "crear_ticket": "aprobar",
+    "responder_cliente": "aprobar",
+    "reprogramar_tour": "aprobar",
+    "reembolsar": "aprobar",
+    "ejecutar_sql": "aprobar",
+    "desplegar_version": "aprobar"
+  },
+  "limites": {}
+}
