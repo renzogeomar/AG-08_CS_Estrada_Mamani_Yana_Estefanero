@@ -1,4 +1,4 @@
-"""HU-RC-21: calcular el reembolso por cancelación (tarea 4: derivación al supervisor)."""
+"""HU-RC-21: calcular el reembolso por cancelación de una reserva de RutaColca."""
 import math
 from decimal import ROUND_HALF_UP, Decimal, InvalidOperation
 
@@ -19,7 +19,7 @@ def _validar_entradas(monto_pagado, horas_antes, motivo):
         raise ValueError("El monto y las horas deben ser números") from None
     if not monto.is_finite() or not Decimal("0") < monto <= MONTO_MAXIMO:
         raise ValueError(f"Monto fuera de rango: {monto_pagado}")
-    if math.isnan(horas) or horas < 0:
+    if not math.isfinite(horas) or horas < 0:
         raise ValueError("Las horas antes del tour no pueden ser negativas")
     if motivo not in MOTIVOS:
         raise ValueError(f"Motivo desconocido {motivo!r}; use uno de {MOTIVOS}")
