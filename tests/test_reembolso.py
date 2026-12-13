@@ -28,7 +28,7 @@ def test_deriva_a_supervisor_segun_la_politica():
 
 
 @pytest.mark.parametrize("monto, horas, motivo", [("0", 10, "cliente"), ("-5", 10, "cliente"),
-                                                  ("20000", 10, "cliente"), ("100", -1, "cliente"),
+                                                  ("10000.01", 10, "cliente"), ("100", -1, "cliente"),
                                                   ("100", 10, "lluvia")])
 def test_rechaza_entradas_invalidas(monto, horas, motivo):
     with pytest.raises(ValueError):
