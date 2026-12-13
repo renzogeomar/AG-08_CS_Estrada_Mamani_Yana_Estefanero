@@ -5,7 +5,7 @@
 - [Pull Request propio y comentario de revisión](pr-propio.md)
 - [Bitácora de IA](bitacora-ia.md)
 - [AGENTS.md](../../../AGENTS.md)
-- [Informe final (Word)](informe/Informe_AG15_RutaColca.docx)
+- [Informe final (PDF)](Informe_AG15_RutaColca.pdf)
 - Salidas reales de pruebas y compuertas: [`salidas/`](salidas/) · Figuras: [`img/`](img/)
 
 Reproducir: `pip install pytest pytest-cov ruff bandit radon` y luego `python calidad/verificar.py rutacolca.reembolso` (debe dar 7/7).
