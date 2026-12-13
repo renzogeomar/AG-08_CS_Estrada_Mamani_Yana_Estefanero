@@ -26,4 +26,34 @@ Escenario: cancelación por clima de un tour caro
   Dado un pago de S/ 520.00
   Cuando el operador cancela por clima
   Entonces el reembolso es S/ 520.00 y se deriva a un supervisor
+
+Esquema del escenario: 4. Inicio del tramo de media devolución
+  Dado un pago de S/ 100.00
+  Cuando el cliente cancela <horas> horas antes
+  Entonces recibe S/ <total> y no se deriva
+  Ejemplos:
+    | horas | total |
+    | 23.99 | 0.00  |
+    | 24    | 50.00 |
+    | 71.99 | 50.00 |
+
+Esquema del escenario: 5. Datos inválidos
+  Dado un pago de S/ <pago> y una anticipación de <horas> horas
+  Cuando se calcula el reembolso por <motivo>
+  Entonces se lanza ValueError sin emitir un monto
+  Ejemplos:
+    | pago     | horas | motivo  |
+    | 10000.01 | 24    | cliente |
+    | 0        | 24    | cliente |
+    | 100      | -1    | clima   |
+    | 100      | 24    | lluvia  |
+
+Esquema del escenario: 6. Derivación sobre el importe redondeado
+  Dado un pago de S/ <pago>
+  Cuando el cliente cancela 30 horas antes
+  Entonces se devuelven S/ <total> y la derivación es <derivar>
+  Ejemplos:
+    | pago   | total  | derivar |
+    | 600.00 | 300.00 | no      |
+    | 600.01 | 300.01 | sí      |
 ```
