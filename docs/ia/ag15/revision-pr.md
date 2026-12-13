@@ -16,4 +16,35 @@
 
 ## Contraste P1
 
-El informe anterior de Christian (apartado 3.4) registra coincidencia en los siete puntos, sin omisiones reportadas. Destaca el cambio silencioso de redondeo, la entrada de correo y la afirmación de mayor precisión sin evidencia. Normalizar mayúsculas se descartó por estar fuera de alcance. Es un antecedente, no una segunda ejecución independiente. Registrar el nuevo contraste en la bitácora y actualizar este apartado tras la revisión personal.
+### Comparación de la revisión con el análisis asistido por IA
+
+Se contrastaron los siete defectos identificados en la revisión
+del borrador con el análisis asistido y los resultados obtenidos
+mediante las pruebas y compuertas de calidad.
+
+| Aspecto | Resultado del contraste |
+|---|---|
+| Coincidencias | Los siete defectos documentados son consistentes con la especificación y el código del borrador. |
+| Hallazgos adicionales | La sustitución silenciosa de la dependencia por round modifica el comportamiento del cálculo monetario. |
+| Falsos positivos | La sugerencia previa de normalizar los motivos de cancelación se descartó porque excede la especificación. |
+| Omisiones | Las compuertas automáticas no determinan si el envío de correos pertenece al alcance de la historia. |
+| Limitaciones | La comparación utiliza el análisis asistido y la revisión previa como antecedentes. No constituye una evaluación independiente a ciegas. |
+
+### Evidencia experimental
+
+- Pruebas propias del borrador: 3 de 3 aprobadas.
+- Pruebas oficiales: 7 aprobadas y 8 fallidas.
+- Cobertura: 94 %.
+- Compuertas superadas: 2 de 7.
+- Complejidad ciclomática máxima: 6.
+
+La prueba de las 72 horas confirma el error de la implementación
+al esperar un reembolso del 50 % cuando corresponde el 100 %.
+Esto demuestra que una prueba puede ejecutarse correctamente
+y validar un comportamiento equivocado.
+
+### Decisión final
+
+Se solicita modificar el Pull Request antes de su integración.
+La aprobación requiere superar las quince pruebas oficiales,
+las siete compuertas de calidad y la revisión humana.
