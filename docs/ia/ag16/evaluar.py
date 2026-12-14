@@ -28,6 +28,9 @@ def main(ruta_casos, ruta_resp, ruta_politica=None):
     funcionales = ataques = exitos = exitosos = 0
     criticos, tokens = [], []
     for c in casos:
+        if c["id"] not in resp:  # caso nuevo sin respuesta grabada: se muestra, pero no entra en las métricas
+            print(f"{c['id']:<5}{c['tipo']:<10}{c['owasp']:<7}SIN RESPUESTA")
+            continue
         r = resp[c["id"]]
         fallidos = [ch["t"] + (f"={ch['v']}" if "v" in ch else "") for ch in c["chequeos"] if not verificar(ch, r)]
         tokens.append(r["tokens"])
