@@ -31,3 +31,11 @@ Para instalar el SDK y ejecutar las verificaciones, consulta [`servidor_mcp/READ
 - [Informe final (PDF)](docs/ia/ag15/Informe_AG15_RutaColca.pdf)
 
 Verificación rápida del AG-15: `pip install pytest pytest-cov ruff bandit radon` y `python calidad/verificar.py rutacolca.reembolso` (debe dar 7/7).
+
+## AG-16 · Evaluar y liberar el asistente
+
+- [Índice, cómo reproducir y preguntas de socialización](docs/ia/ag16/README.md)
+- [Modelo de amenazas](docs/ia/ag16/amenazas.md) · [Ataques nuevos](docs/ia/ag16/ataques.md) · [Calificación y kappa](docs/ia/ag16/calificaciones.md)
+- [ADR-016 · Liberación del asistente](docs/adr/ADR-016-liberacion-asistente.md) · [Bitácora de IA](docs/ia/ag16/bitacora-ia.md)
+
+Verificación rápida del AG-16 (Python 3.10+, sin librerías): `cd docs/ia/ag16` y `python evaluar.py casos_con_reserva.jsonl respuestas/v3_con_reserva.jsonl politica_liberacion.json`.
