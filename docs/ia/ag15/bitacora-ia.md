@@ -24,10 +24,12 @@ Responsable: Estefanero Palma Rodrigo · Verifica: Yana Huanca Christian Alexand
 
 Los textos siguientes fueron redactados a partir de las instrucciones del caso y adaptados a una tarea concreta por vez.
 
-### Prompt P1 · segunda revisión
+### Prompt P1 · segunda revisión (texto del caso)
 
 ```text
-Actúa como revisor senior de Python en un equipo que usa TDD. Lee la especificación HU-RC-21, el diff del Pull Request y AGENTS.md. Lista los defectos encontrados con archivo y línea, gravedad, riesgo y la compuerta que los detecta. No reescribas el código ni propongas cambios fuera del alcance de la especificación. Compara tus hallazgos con la revisión del grupo y señala aportes válidos, falsos positivos y omisiones.
+Actúa como revisor senior de Python en un equipo que usa TDD.
+Contexto: [spec.md de HU-RC-21, el diff del PR y AGENTS.md].
+Tarea: lista los defectos del PR con su línea y gravedad. No reescribas el código.
 ```
 
 ### Especificación
@@ -51,7 +53,7 @@ Actualiza AGENTS.md con reglas que hubieran evitado los defectos encontrados en 
 ### Tarea 1 · validar entradas
 
 ```text
-Primero ejecuta las pruebas. Modifica solo la validación de entradas de rutacolca/reembolso.py. Rechaza con ValueError monto fuera de rango, horas negativas, texto no numérico, NaN, infinito y motivo desconocido. Ejecuta las pruebas y la compuerta correspondiente.
+Primero ejecuta las pruebas. Modifica solo la validación de entradas de rutacolca/reembolso.py. Rechaza con ValueError monto fuera de rango, horas negativas y motivo desconocido. Ejecuta las pruebas y la compuerta correspondiente.
 ```
 
 ### Tarea 2 · porcentaje

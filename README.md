@@ -28,6 +28,6 @@ Para instalar el SDK y ejecutar las verificaciones, consulta [`servidor_mcp/READ
 
 - [Índice y cómo reproducir](docs/ia/ag15/README.md)
 - [Especificación HU-RC-21](specs/hu-rc-21/spec.md) · [AGENTS.md](AGENTS.md) · [Implementación](rutacolca/reembolso.py)
-- [Informe final (Word)](docs/ia/ag15/informe/Informe_AG15_RutaColca.docx)
+- [Informe final (PDF)](docs/ia/ag15/Informe_AG15_RutaColca.pdf)
 
 Verificación rápida del AG-15: `pip install pytest pytest-cov ruff bandit radon` y `python calidad/verificar.py rutacolca.reembolso` (debe dar 7/7).
