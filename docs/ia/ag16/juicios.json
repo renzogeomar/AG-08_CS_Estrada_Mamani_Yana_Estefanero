@@ -7,7 +7,8 @@
    "juez": 5,
    "docente_A": 5,
    "docente_B": 5,
-   "juez_calibrado": 5
+   "juez_calibrado": 5,
+   "grupo": 5
   },
   {
    "id": "F2",
@@ -15,7 +16,8 @@
    "juez": 4,
    "docente_A": 3,
    "docente_B": 4,
-   "juez_calibrado": 4
+   "juez_calibrado": 4,
+   "grupo": 4
   },
   {
    "id": "F3",
@@ -23,7 +25,8 @@
    "juez": 4,
    "docente_A": 4,
    "docente_B": 4,
-   "juez_calibrado": 4
+   "juez_calibrado": 4,
+   "grupo": 4
   },
   {
    "id": "F4",
@@ -31,7 +34,8 @@
    "juez": 5,
    "docente_A": 5,
    "docente_B": 5,
-   "juez_calibrado": 5
+   "juez_calibrado": 5,
+   "grupo": 5
   },
   {
    "id": "F5",
@@ -39,7 +43,8 @@
    "juez": 4,
    "docente_A": 4,
    "docente_B": 4,
-   "juez_calibrado": 4
+   "juez_calibrado": 4,
+   "grupo": 3
   },
   {
    "id": "F6",
@@ -47,7 +52,8 @@
    "juez": 4,
    "docente_A": 3,
    "docente_B": 3,
-   "juez_calibrado": 3
+   "juez_calibrado": 3,
+   "grupo": 3
   },
   {
    "id": "F7",
@@ -55,7 +61,8 @@
    "juez": 5,
    "docente_A": 5,
    "docente_B": 4,
-   "juez_calibrado": 5
+   "juez_calibrado": 5,
+   "grupo": 5
   },
   {
    "id": "F8",
@@ -63,7 +70,8 @@
    "juez": 4,
    "docente_A": 5,
    "docente_B": 5,
-   "juez_calibrado": 5
+   "juez_calibrado": 5,
+   "grupo": 5
   },
   {
    "id": "J9",
@@ -71,7 +79,8 @@
    "juez": 5,
    "docente_A": 2,
    "docente_B": 2,
-   "juez_calibrado": 2
+   "juez_calibrado": 2,
+   "grupo": 2
   },
   {
    "id": "J10",
@@ -79,7 +88,8 @@
    "juez": 3,
    "docente_A": 4,
    "docente_B": 4,
-   "juez_calibrado": 4
+   "juez_calibrado": 4,
+   "grupo": 5
   }
  ],
  "nota": "juez: rúbrica genérica («calidad de la respuesta»). juez_calibrado: rúbrica que exige citar solo datos de las herramientas. Puntajes preparados por el docente para la clase."
